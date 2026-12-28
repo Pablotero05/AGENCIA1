@@ -84,7 +84,7 @@ const contentData = {
         detail: `
           <div class="mb-8 text-center max-w-2xl mx-auto">
             <h3 class="text-2xl font-bold text-[var(--dark-text-color)] mb-4" style="font-family: var(--font-family-heading);">Tu equipaje, en buenas manos</h3>
-            <p class="leading-relaxed text-lg">¿Quieres evitar dolores de espalda mientras haces el Camino? En Tu Buen Camino nos preocupamos por tu comodidad. De esta manera irás más rápido y evitarás dolores de espalda innecesarios.</p>
+            <p class="leading-relaxed text-lg">¿Quieres evitar dolores de espalda mientras haces el Camino? En Step to Santiago nos preocupamos por tu comodidad. De esta manera irás más rápido y evitarás dolores de espalda innecesarios.</p>
           </div>
           <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
             <div class="bg-white p-5 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow relative overflow-hidden group">

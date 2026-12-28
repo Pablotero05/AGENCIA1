@@ -19,22 +19,17 @@ class StsFooter extends HTMLElement {
               </a>
               <p class="text-white/70 text-sm mb-6 leading-relaxed">
                 Agencia especializada en el Camino de Santiago desde Santiago de
-                Compostela. Más de 10 años acompañando peregrinos en su viaje
-                espiritual.
+                Compostela. Te ayudamos a organizar tu viaje.
               </p>
               <!-- Redes sociales -->
               <div class="flex gap-4">
-                <a href="#" aria-label="Instagram"
+                <a href="https://www.instagram.com/steptosantiago/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
                   class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-[var(--accent-color)] transition-colors">
                   <i class="fa-brands fa-instagram" aria-hidden="true"></i>
                 </a>
-                <a href="#" aria-label="Facebook"
+                <a href="https://www.facebook.com/people/SteptoSantiago/61574136931171/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
                   class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-[var(--accent-color)] transition-colors">
                   <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
-                </a>
-                <a href="#" aria-label="YouTube"
-                  class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-[var(--accent-color)] transition-colors">
-                  <i class="fa-brands fa-youtube" aria-hidden="true"></i>
                 </a>
               </div>
             </div>
