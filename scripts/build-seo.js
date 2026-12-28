@@ -244,7 +244,7 @@ function generateRoutePageHTML(ruta, lang) {
           "name": lang === 'en' ? `What is included in the organized tour?` : lang === 'pt' ? `O que está incluído no pacote organizado?` : `¿Qué incluye el paquete organizado?`,
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": lang === 'en' ? `Selected accommodations, daily luggage transfer between stages, pilgrim credential, 24/7 phone assistance, and travel insurance.` : lang === 'pt' ? `Alojamentos selecionados, transporte diário de bagagem entre etapas, credencial do peregrino, assistência 24/7 e seguro de viagem.` : `Alojamientos seleccionados, traslado de equipaje entre etapas, credencial del peregrino, asistencia 24h y seguro de viaje.`
+            "text": lang === 'en' ? `Selected accommodations, daily luggage transfer between stages, pilgrim credential, and 24/7 phone assistance.` : lang === 'pt' ? `Alojamentos selecionados, transporte diário de bagagem entre etapas, credencial do peregrino e assistência 24/7.` : `Alojamientos seleccionados, traslado de equipaje entre etapas, credencial del peregrino y asistencia 24h.`
           }
         },
         {

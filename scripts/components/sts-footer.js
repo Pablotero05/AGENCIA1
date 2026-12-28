@@ -15,13 +15,12 @@ class StsFooter extends HTMLElement {
 
     const labels = {
       es: {
-        desc: "Agencia especializada en el Camino de Santiago desde Santiago de Compostela. Más de 10 años acompañando peregrinos en su viaje espiritual.",
+        desc: "Agencia especializada en el Camino de Santiago desde Santiago de Compostela. Te ayudamos a organizar tu viaje de principio a fin.",
         rutas: "Rutas",
         verTodas: "Ver todas las rutas",
         servicios: "Servicios",
         contacto: "Contacto",
         faq: "Preguntas Frecuentes",
-        opiniones: "Opiniones de Peregrinos",
         derechos: "Todos los derechos reservados.",
         privacidad: "Política de Privacidad",
         aviso: "Aviso Legal",
@@ -40,13 +39,12 @@ class StsFooter extends HTMLElement {
         sInicio: "Transporte al Inicio"
       },
       en: {
-        desc: "Agency specialized in the Camino de Santiago from Santiago de Compostela. More than 10 years accompanying pilgrims on their spiritual journey.",
+        desc: "Agency specialized in the Camino de Santiago from Santiago de Compostela. We help you organize your trip from start to finish.",
         rutas: "Routes",
         verTodas: "View all routes",
         servicios: "Services",
         contacto: "Contact",
         faq: "Frequently Asked Questions",
-        opiniones: "Pilgrim Reviews",
         derechos: "All rights reserved.",
         privacidad: "Privacy Policy",
         aviso: "Legal Notice",
@@ -65,13 +63,12 @@ class StsFooter extends HTMLElement {
         sInicio: "Transfer to Start"
       },
       por: {
-        desc: "Agência especializada no Caminho de Santiago a partir de Santiago de Compostela. Mais de 10 anos acompanhando peregrinos em sua jornada espiritual.",
+        desc: "Agência especializada no Caminho de Santiago a partir de Santiago de Compostela. Ajudamos a organizar a sua viagem do início ao fim.",
         rutas: "Rotas",
         verTodas: "Ver todas as rotas",
         servicios: "Serviços",
         contacto: "Contato",
-        faq: "Perguntas Frecuentes",
-        opiniones: "Opiniões de Peregrinos",
+        faq: "Perguntas Frequentes",
         derechos: "Todos os direitos reservados.",
         privacidad: "Política de Privacidade",
         aviso: "Aviso Legal",
@@ -116,17 +113,13 @@ class StsFooter extends HTMLElement {
               </p>
               <!-- Redes sociales -->
               <div class="flex gap-4">
-                <a href="#" aria-label="Instagram"
+                <a href="https://www.instagram.com/steptosantiago/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
                   class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-[var(--accent-color)] transition-colors">
                   <i class="fa-brands fa-instagram" aria-hidden="true"></i>
                 </a>
-                <a href="#" aria-label="Facebook"
+                <a href="https://www.facebook.com/people/SteptoSantiago/61574136931171/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
                   class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-[var(--accent-color)] transition-colors">
                   <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
-                </a>
-                <a href="#" aria-label="YouTube"
-                  class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-[var(--accent-color)] transition-colors">
-                  <i class="fa-brands fa-youtube" aria-hidden="true"></i>
                 </a>
               </div>
             </div>
@@ -184,7 +177,6 @@ class StsFooter extends HTMLElement {
               </p>
               <div class="flex flex-wrap gap-6 justify-center items-center">
                 <a href="/${lang}/pages/preguntas-frecuentes.html" class="text-white/70 hover:text-[var(--accent-color)] text-sm transition-colors font-medium">${t.faq}</a>
-                <a href="/${lang}/pages/opiniones.html" class="text-white/70 hover:text-[var(--accent-color)] text-sm transition-colors font-medium">${t.opiniones}</a>
                 <a href="/${lang}/pages/politicas.html" class="text-white/50 hover:text-white text-sm transition-colors">${t.privacidad}</a>
                 <a href="/${lang}/pages/legal.html" class="text-white/50 hover:text-white text-sm transition-colors">${t.aviso}</a>
                 <a href="/${lang}/pages/terminos.html" class="text-white/50 hover:text-white text-sm transition-colors">${t.terminos}</a>

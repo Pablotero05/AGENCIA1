@@ -99,12 +99,10 @@ document.addEventListener('DOMContentLoaded', () => {
     if (rutaId) {
         const selectRuta = form.querySelector('select[name="ruta"]');
         if(selectRuta) {
-            let found = Array.from(selectRuta.options).some(o => o.value === rutaId);
-            if(!found) {
-                const opt = new Option(rutaId.toUpperCase(), rutaId);
-                selectRuta.add(opt);
+            // Un id desconocido no se muestra: se queda la opción por defecto
+            if (Array.from(selectRuta.options).some(o => o.value === rutaId)) {
+                selectRuta.value = rutaId;
             }
-            selectRuta.value = rutaId;
         }
     }
 });

@@ -4,6 +4,66 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/es/pages/opiniones",
+      "destination": "/es/",
+      "permanent": false
+    },
+    {
+      "source": "/es/pages/opiniones.html",
+      "destination": "/es/",
+      "permanent": false
+    },
+    {
+      "source": "/es/pages/opiniones/",
+      "destination": "/es/",
+      "permanent": false
+    },
+    {
+      "source": "/en/pages/opiniones",
+      "destination": "/en/",
+      "permanent": false
+    },
+    {
+      "source": "/en/pages/opiniones.html",
+      "destination": "/en/",
+      "permanent": false
+    },
+    {
+      "source": "/en/pages/opiniones/",
+      "destination": "/en/",
+      "permanent": false
+    },
+    {
+      "source": "/por/pages/opiniones",
+      "destination": "/pt/",
+      "permanent": false
+    },
+    {
+      "source": "/por/pages/opiniones.html",
+      "destination": "/pt/",
+      "permanent": false
+    },
+    {
+      "source": "/por/pages/opiniones/",
+      "destination": "/pt/",
+      "permanent": false
+    },
+    {
+      "source": "/pt/pages/opiniones",
+      "destination": "/pt/",
+      "permanent": false
+    },
+    {
+      "source": "/pt/pages/opiniones.html",
+      "destination": "/pt/",
+      "permanent": false
+    },
+    {
+      "source": "/pt/pages/opiniones/",
+      "destination": "/pt/",
+      "permanent": false
+    },
+    {
       "source": "/es/pages/rutas.html",
       "destination": "/es/rutas/",
       "permanent": true
