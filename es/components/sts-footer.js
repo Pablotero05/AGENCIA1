@@ -18,8 +18,7 @@ class StsFooter extends HTMLElement {
                   class="h-20 md:h-24 w-auto object-contain">
               </a>
               <p class="text-white/70 text-sm mb-6 leading-relaxed">
-                Agencia especializada en el Camino de Santiago desde Santiago de
-                Compostela. Te ayudamos a organizar tu viaje.
+                Agencia especializada en el Camino de Santiago. Te ayudamos a organizar tu viaje.
               </p>
               <!-- Redes sociales -->
               <div class="flex gap-4">

@@ -98,9 +98,9 @@ Patrón obligatorio por página e idioma (ejemplo EN, página Camino Francés de
 
 ## 5. Keywords objetivo y dónde atacarlas
 
-Base extraída de la auditoría de Tubuencamino y Pilgrim (sus páginas con más tráfico y estructura). **El pull del Keyword Planner de Google Ads quedó bloqueado por cuota de API (resetea ~21:45 CEST hoy); en cuanto se pueda, lo ejecuto con esta configuración y fusiono los volúmenes/CPC reales aquí:**
+Base extraída de la auditoría de Pilgrim (sus páginas con más tráfico y estructura). **El pull del Keyword Planner de Google Ads quedó bloqueado por cuota de API (resetea ~21:45 CEST hoy); en cuanto se pueda, lo ejecuto con esta configuración y fusiono los volúmenes/CPC reales aquí:**
 
-- Semillas URL: `tubuencamino.com`, `pilgrim.es`
+- Semillas URL: `pilgrim.es`
 - Semillas keyword EN: *camino de santiago tours, self guided camino, camino frances last 100km, sarria to santiago, camino portugues coastal, camino luggage transfer, camino by bike, camino with dog, camino cost, best time camino*
 - Semillas ES: *camino de santiago organizado, camino frances desde sarria, camino portugues desde tui, camino ingles desde ferrol, transporte de mochilas camino, camino con perro, camino en bici, cuánto cuesta el camino*
 - Geo: US, GB, IE, DE, ES · Idioma: EN + ES
