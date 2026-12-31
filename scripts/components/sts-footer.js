@@ -15,7 +15,7 @@ class StsFooter extends HTMLElement {
 
     const labels = {
       es: {
-        desc: "Agencia especializada en el Camino de Santiago desde Santiago de Compostela. Te ayudamos a organizar tu viaje de principio a fin.",
+        desc: "Agencia especializada en el Camino de Santiago. Te ayudamos a organizar tu viaje de principio a fin.",
         rutas: "Rutas",
         verTodas: "Ver todas las rutas",
         servicios: "Servicios",
@@ -39,7 +39,7 @@ class StsFooter extends HTMLElement {
         sInicio: "Transporte al Inicio"
       },
       en: {
-        desc: "Agency specialized in the Camino de Santiago from Santiago de Compostela. We help you organize your trip from start to finish.",
+        desc: "Agency specialized in the Camino de Santiago. We help you organize your trip from start to finish.",
         rutas: "Routes",
         verTodas: "View all routes",
         servicios: "Services",
@@ -63,7 +63,7 @@ class StsFooter extends HTMLElement {
         sInicio: "Transfer to Start"
       },
       por: {
-        desc: "Agência especializada no Caminho de Santiago a partir de Santiago de Compostela. Ajudamos a organizar a sua viagem do início ao fim.",
+        desc: "Agência especializada no Caminho de Santiago. Ajudamos a organizar a sua viagem do início ao fim.",
         rutas: "Rotas",
         verTodas: "Ver todas as rotas",
         servicios: "Serviços",
